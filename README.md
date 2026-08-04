@@ -1,1 +1,1 @@
-# Integrated-Fitness-and-Dietary-Planning1.0
+# Integrated-Fitness-and-Dietary-Planning

@@ -1,0 +1,8 @@
+{
+  "name": "Integrated Fitness & Dietary Planning AI",
+  "description": "Personalized AI fitness and nutrition companion featuring metabolic calculation, dietary filtering, workout safety shield, and multi-model recommender system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
